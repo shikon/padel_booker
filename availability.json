@@ -88,8 +88,8 @@
     "padellers_vhv_2026-12-02_10:30_90": {
       "openCourts": 1,
       "maxCourts": 6,
-      "totalPrice": 39.0,
-      "perPlayerPrice": 9.75,
+      "totalPrice": 46.0,
+      "perPlayerPrice": 11.5,
       "isPeak": false,
       "availableCourtNames": [
         "Indoor Baan 1"
@@ -110,8 +110,8 @@
     "padellers_vhv_2026-12-02_11:00_90": {
       "openCourts": 1,
       "maxCourts": 6,
-      "totalPrice": 39.0,
-      "perPlayerPrice": 9.75,
+      "totalPrice": 49.5,
+      "perPlayerPrice": 12.38,
       "isPeak": false,
       "availableCourtNames": [
         "Indoor Baan 1"
@@ -132,8 +132,8 @@
     "padellers_vhv_2026-12-02_11:30_90": {
       "openCourts": 1,
       "maxCourts": 6,
-      "totalPrice": 39.0,
-      "perPlayerPrice": 9.75,
+      "totalPrice": 49.5,
+      "perPlayerPrice": 12.38,
       "isPeak": false,
       "availableCourtNames": [
         "Indoor Baan 1"
@@ -286,8 +286,8 @@
     "padellers_vhv_2026-12-02_15:30_90": {
       "openCourts": 1,
       "maxCourts": 6,
-      "totalPrice": 46.0,
-      "perPlayerPrice": 11.5,
+      "totalPrice": 39.0,
+      "perPlayerPrice": 9.75,
       "isPeak": false,
       "availableCourtNames": [
         "Indoor Baan 1"
@@ -330,9 +330,9 @@
     "padellers_vhv_2026-12-02_21:30_90": {
       "openCourts": 1,
       "maxCourts": 6,
-      "totalPrice": 55.5,
-      "perPlayerPrice": 13.88,
-      "isPeak": true,
+      "totalPrice": 39.0,
+      "perPlayerPrice": 9.75,
+      "isPeak": false,
       "availableCourtNames": [
         "Indoor Baan 1"
       ],
@@ -418,8 +418,8 @@
     "padellers_vhv_2026-12-03_10:30_90": {
       "openCourts": 1,
       "maxCourts": 6,
-      "totalPrice": 39.0,
-      "perPlayerPrice": 9.75,
+      "totalPrice": 42.5,
+      "perPlayerPrice": 10.62,
       "isPeak": false,
       "availableCourtNames": [
         "Indoor Baan 1"
@@ -440,8 +440,8 @@
     "padellers_vhv_2026-12-03_11:00_90": {
       "openCourts": 1,
       "maxCourts": 6,
-      "totalPrice": 39.0,
-      "perPlayerPrice": 9.75,
+      "totalPrice": 46.0,
+      "perPlayerPrice": 11.5,
       "isPeak": false,
       "availableCourtNames": [
         "Indoor Baan 1"
@@ -462,9 +462,9 @@
     "padellers_vhv_2026-12-03_11:30_90": {
       "openCourts": 1,
       "maxCourts": 6,
-      "totalPrice": 39.0,
-      "perPlayerPrice": 9.75,
-      "isPeak": false,
+      "totalPrice": 51.5,
+      "perPlayerPrice": 12.88,
+      "isPeak": true,
       "availableCourtNames": [
         "Indoor Baan 1"
       ],
@@ -484,9 +484,9 @@
     "padellers_vhv_2026-12-03_12:00_90": {
       "openCourts": 1,
       "maxCourts": 6,
-      "totalPrice": 39.0,
-      "perPlayerPrice": 9.75,
-      "isPeak": false,
+      "totalPrice": 55.5,
+      "perPlayerPrice": 13.88,
+      "isPeak": true,
       "availableCourtNames": [
         "Indoor Baan 1"
       ],
@@ -616,8 +616,8 @@
     "padellers_vhv_2026-12-03_15:00_90": {
       "openCourts": 1,
       "maxCourts": 6,
-      "totalPrice": 42.5,
-      "perPlayerPrice": 10.62,
+      "totalPrice": 39.0,
+      "perPlayerPrice": 9.75,
       "isPeak": false,
       "availableCourtNames": [
         "Indoor Baan 1"
@@ -638,8 +638,8 @@
     "padellers_vhv_2026-12-03_15:30_90": {
       "openCourts": 1,
       "maxCourts": 6,
-      "totalPrice": 46.0,
-      "perPlayerPrice": 11.5,
+      "totalPrice": 39.0,
+      "perPlayerPrice": 9.75,
       "isPeak": false,
       "availableCourtNames": [
         "Indoor Baan 1"
@@ -660,8 +660,8 @@
     "padellers_vhv_2026-12-03_16:00_90": {
       "openCourts": 1,
       "maxCourts": 6,
-      "totalPrice": 49.5,
-      "perPlayerPrice": 12.38,
+      "totalPrice": 39.0,
+      "perPlayerPrice": 9.75,
       "isPeak": false,
       "availableCourtNames": [
         "Indoor Baan 1"
@@ -1804,8 +1804,8 @@
     "padellers_vhv_2026-12-07_11:00_90": {
       "openCourts": 1,
       "maxCourts": 6,
-      "totalPrice": 39.0,
-      "perPlayerPrice": 9.75,
+      "totalPrice": 55.5,
+      "perPlayerPrice": 13.88,
       "isPeak": false,
       "availableCourtNames": [
         "Indoor Baan 1"
@@ -1826,8 +1826,8 @@
     "padellers_vhv_2026-12-07_12:00_90": {
       "openCourts": 1,
       "maxCourts": 6,
-      "totalPrice": 39.0,
-      "perPlayerPrice": 9.75,
+      "totalPrice": 53.0,
+      "perPlayerPrice": 13.25,
       "isPeak": false,
       "availableCourtNames": [
         "Indoor Baan 1"
@@ -1848,8 +1848,8 @@
     "padellers_vhv_2026-12-07_12:30_90": {
       "openCourts": 1,
       "maxCourts": 6,
-      "totalPrice": 39.0,
-      "perPlayerPrice": 9.75,
+      "totalPrice": 50.5,
+      "perPlayerPrice": 12.62,
       "isPeak": false,
       "availableCourtNames": [
         "Indoor Baan 1"
@@ -2090,9 +2090,9 @@
     "padellers_vhv_2026-12-07_21:00_90": {
       "openCourts": 1,
       "maxCourts": 6,
-      "totalPrice": 55.5,
-      "perPlayerPrice": 13.88,
-      "isPeak": true,
+      "totalPrice": 49.5,
+      "perPlayerPrice": 12.38,
+      "isPeak": false,
       "availableCourtNames": [
         "Indoor Baan 1"
       ],
@@ -2134,9 +2134,9 @@
     "padellers_vhv_2026-12-08_09:00_90": {
       "openCourts": 1,
       "maxCourts": 6,
-      "totalPrice": 39.0,
-      "perPlayerPrice": 9.75,
-      "isPeak": false,
+      "totalPrice": 51.5,
+      "perPlayerPrice": 12.88,
+      "isPeak": true,
       "availableCourtNames": [
         "Indoor Baan 1"
       ],
@@ -2156,9 +2156,9 @@
     "padellers_vhv_2026-12-08_09:30_90": {
       "openCourts": 1,
       "maxCourts": 6,
-      "totalPrice": 39.0,
-      "perPlayerPrice": 9.75,
-      "isPeak": false,
+      "totalPrice": 55.5,
+      "perPlayerPrice": 13.88,
+      "isPeak": true,
       "availableCourtNames": [
         "Indoor Baan 1"
       ],
@@ -2178,9 +2178,9 @@
     "padellers_vhv_2026-12-08_10:00_90": {
       "openCourts": 1,
       "maxCourts": 6,
-      "totalPrice": 39.0,
-      "perPlayerPrice": 9.75,
-      "isPeak": false,
+      "totalPrice": 55.5,
+      "perPlayerPrice": 13.88,
+      "isPeak": true,
       "availableCourtNames": [
         "Indoor Baan 1"
       ],
@@ -2431,9 +2431,53 @@
     "padellers_vhv_2026-12-08_21:30_60": {
       "openCourts": 1,
       "maxCourts": 6,
-      "totalPrice": 55.5,
-      "perPlayerPrice": 13.88,
-      "isPeak": true,
+      "totalPrice": 39.0,
+      "perPlayerPrice": 9.75,
+      "isPeak": false,
+      "availableCourtNames": [
+        "Indoor Baan 1"
+      ],
+      "supported": true
+    },
+    "padellers_vhv_2026-12-08_15:00_60": {
+      "openCourts": 1,
+      "maxCourts": 6,
+      "totalPrice": 28.33,
+      "perPlayerPrice": 7.08,
+      "isPeak": false,
+      "availableCourtNames": [
+        "Indoor Baan 1"
+      ],
+      "supported": true
+    },
+    "padellers_vhv_2026-12-08_15:00_90": {
+      "openCourts": 1,
+      "maxCourts": 6,
+      "totalPrice": 42.5,
+      "perPlayerPrice": 10.62,
+      "isPeak": false,
+      "availableCourtNames": [
+        "Indoor Baan 1"
+      ],
+      "supported": true
+    },
+    "padellers_vhv_2026-12-08_15:30_60": {
+      "openCourts": 1,
+      "maxCourts": 6,
+      "totalPrice": 30.67,
+      "perPlayerPrice": 7.67,
+      "isPeak": false,
+      "availableCourtNames": [
+        "Indoor Baan 1"
+      ],
+      "supported": true
+    },
+    "padellers_vhv_2026-12-08_15:30_90": {
+      "openCourts": 1,
+      "maxCourts": 6,
+      "totalPrice": 46.0,
+      "perPlayerPrice": 11.5,
+      "isPeak": false,
       "availableCourtNames": [
         "Indoor Baan 1"
       ],
@@ -3564,8 +3608,8 @@
     "padellers_vhv_2026-12-11_16:30_90": {
       "openCourts": 1,
       "maxCourts": 6,
-      "totalPrice": 49.5,
-      "perPlayerPrice": 12.38,
+      "totalPrice": 45.5,
+      "perPlayerPrice": 11.38,
       "isPeak": false,
       "availableCourtNames": [
         "Indoor Baan 1"

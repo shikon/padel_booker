@@ -1,5 +1,7 @@
 import json
 import re
+import urllib.parse
+import urllib.request
 from collections import defaultdict
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
@@ -13,6 +15,22 @@ VENUE_MAX_COURTS = {
     "peakz_beurs": 8,
     "peakz_vijfkamp": 7,
     "david_lloyd_vhv": 4,
+}
+
+PEAKZ_FOYS_ORG_ID = "df82f4dd-fd87-4af5-9c2f-656fe1a44357"
+PEAKZ_DEFAULT_LOCATION_IDS = {
+    "peakz_beurs": "ca112570-7e24-49e5-9c89-9d1ad299f116",
+    "peakz_vijfkamp": "e4b73983-6b0a-47cc-9223-2079519a4599",
+}
+PEAKZ_FOYS_HEADERS = {
+    "x-organisationid": PEAKZ_FOYS_ORG_ID,
+    "x-federationid": PEAKZ_FOYS_ORG_ID,
+    "Accept": "application/json",
+    "Referer": "https://www.peakzpadel.nl/reserveren/court-booking/reservation",
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+    ),
 }
 
 
@@ -51,167 +69,104 @@ def parse_duration(val):
     return 60
 
 
+def _fetch_foys_json(url):
+    """Fetch JSON from Peakz's public FOYS court-booking API with 1 retry."""
+    last_err = None
+    for _ in range(2):
+        try:
+            req = urllib.request.Request(url, headers=PEAKZ_FOYS_HEADERS)
+            with urllib.request.urlopen(req, timeout=15) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except Exception as exc:
+            last_err = exc
+    raise last_err
+
+
+def resolve_peakz_locations(venue_id, location_label):
+    """Resolve Peakz FOYS location UUID and reservationTypeId dynamically, with safe fallback."""
+    fallback_id = PEAKZ_DEFAULT_LOCATION_IDS.get(venue_id)
+    try:
+        locs = _fetch_foys_json("https://api.foys.io/court-booking/public/api/v1/locations")
+        if isinstance(locs, dict):
+            locs = locs.get("data", [])
+        if isinstance(locs, list):
+            for loc in locs:
+                display_name = (loc.get("displayName") or "").lower()
+                if location_label.lower() in display_name:
+                    res_types = [r.get("id") for r in loc.get("reservationTypes", []) if r.get("id") is not None]
+                    res_type_id = 6 if 6 in res_types else (res_types[0] if res_types else 6)
+                    loc_id = loc.get("id") or fallback_id
+                    if loc_id:
+                        return loc_id, res_type_id
+    except Exception as exc:
+        print(f"[Peakz] Location lookup fallback for {venue_id}: {exc}")
+    return fallback_id, 6
+
+
 def scrape_peakz_location(context, venue_id, location_label, expected_courts):
     """
-    Opens Peakz FOYS booking widget, explicitly selects the Eindhoven club
-    (Beursgebouw or Vijfkamplaan) so it never pulls Utrecht ('Pon Centre Court'),
-    and extracts open slots across DAYS_AHEAD.
+    Queries Peakz FOYS public JSON API directly for the Eindhoven club
+    (Beursgebouw or Vijfkamplaan) across DAYS_AHEAD.
     """
     blocks = []
     now_nl = datetime.now(TZ_NL)
-    page = context.new_page()
-    captured = []
+    location_id, res_type_id = resolve_peakz_locations(venue_id, location_label)
+    if not location_id:
+        print(f"[Peakz] Missing locationId for {venue_id}")
+        return []
 
-    def on_res(res):
-        if res.status == 200 and "json" in res.headers.get("content-type", ""):
-            try:
-                captured.append((res.url, res.json()))
-            except Exception:
-                pass
+    for day_offset in range(DAYS_AHEAD):
+        target_dt = now_nl + timedelta(days=day_offset)
+        date_iso = target_dt.strftime("%Y-%m-%d")
+        query = urllib.parse.urlencode([
+            ("reservationTypeId", res_type_id),
+            ("locationId", location_id),
+            ("playingTimes[]", 60),
+            ("playingTimes[]", 90),
+            ("playingTimes[]", 120),
+            ("date", f"{date_iso}T00:00"),
+        ])
+        url = f"https://api.foys.io/court-booking/public/api/v1/locations/search?{query}"
 
-    page.on("response", on_res)
-
-    try:
-        page.goto(
-            "https://www.peakzpadel.nl/reserveren/court-booking/reservation",
-            wait_until="networkidle",
-            timeout=35000,
-        )
-        page.wait_for_timeout(2000)
-
-        # Dismiss Cookiebot banner if present
         try:
-            cookie_btn = page.locator("#CybotCookiebotDialogBodyLevelButtonLevelOptinAllowAll, button:has-text('Alles accepteren')").first
-            if cookie_btn.count() > 0 and cookie_btn.is_visible():
-                cookie_btn.click(timeout=2000)
-                page.wait_for_timeout(1000)
-        except Exception:
-            pass
+            payload = _fetch_foys_json(url)
+        except Exception as exc:
+            print(f"[Peakz] Error fetching {venue_id} for {date_iso}: {exc}")
+            continue
 
-        # Wait for any loading modal overlay to disappear
-        try:
-            page.locator(".modal").first.wait_for(state="hidden", timeout=8000)
-        except Exception:
-            pass
+        loc_list = payload if isinstance(payload, list) else (payload.get("data", []) if isinstance(payload, dict) else [])
+        for loc_obj in loc_list:
+            if not isinstance(loc_obj, dict):
+                continue
+            display_name = (loc_obj.get("displayName") or "").lower()
+            if location_label.lower() not in display_name:
+                continue  # Safety guard against wrong club data
 
-        # Open location selector if present and click the exact Eindhoven venue
-        loc_clicked = False
-
-        # 1. Try vue-multiselect (Peakz FOYS widget uses .multiselect)
-        try:
-            ms = page.locator(".multiselect").first
-            if ms.count() > 0:
-                ms.click(force=True, timeout=3000)
-                page.wait_for_timeout(500)
-                opt = ms.locator(f".multiselect__option:has-text('{location_label}')").first
-                if opt.count() > 0:
-                    captured.clear()  # Discard initial default-club payloads!
-                    opt.dispatch_event("click")
-                    loc_clicked = True
-                    page.wait_for_timeout(2500)
-        except Exception as e:
-            print(f"[Peakz] multiselect err for {venue_id}: {e}")
-
-        # 2. Try native <select> dropdowns
-        if not loc_clicked:
-            try:
-                selects = page.locator("select")
-                for i in range(selects.count()):
-                    sel_el = selects.nth(i)
-                    opts = sel_el.locator("option").all_inner_texts()
-                    match_opt = next((o for o in opts if location_label.lower() in o.lower()), None)
-                    if match_opt:
-                        captured.clear()
-                        sel_el.select_option(label=match_opt)
-                        loc_clicked = True
-                        page.wait_for_timeout(2500)
-                        break
-            except Exception:
-                pass
-
-        # 2. Fallback to custom dropdown / combobox
-        if not loc_clicked:
-            for selector in [
-                "text=/Amersfoort -/i",
-                "text=/CUPRA Padel Dome/i",
-                "[role='combobox']",
-                "button:has-text('Locatie')",
-                "button:has-text('Utrecht')",
-                "[data-testid*='location']",
-                f"text=/{location_label}/i",
-            ]:
-                try:
-                    el = page.locator(selector).first
-                    if el.count() > 0 and el.is_visible():
-                        el.click(timeout=2000)
-                        page.wait_for_timeout(1000)
-                        target_opt = page.locator(f"text=/{location_label}/i").last
-                        if target_opt.count() > 0 and target_opt.is_visible():
-                            captured.clear()  # Discard initial Utrecht payloads!
-                            target_opt.click(timeout=2000)
-                            loc_clicked = True
-                            page.wait_for_timeout(2500)
-                            break
-                except Exception:
+            for item in loc_obj.get("inventoryItemsTimeSlots", []) or []:
+                if not isinstance(item, dict):
+                    continue
+                c_name = item.get("name") or "Indoor Baan"
+                c_type = (item.get("type") or (item.get("inventoryItemType") or {}).get("name") or "").lower()
+                if "single" in c_type or "pon centre" in str(c_name).lower():
                     continue
 
-        print(f"[Peakz] {venue_id} location selected={loc_clicked}, payloads={len(captured)}")
-        if not loc_clicked:
-            print(f"[Peakz] Warning: could not select {location_label}, skipping to avoid wrong club data")
-            return []
-
-        # Robust day picker loop (keep CSS and XPath selectors separate)
-        for day_offset in range(1, DAYS_AHEAD):
-            target_dt = now_nl + timedelta(days=day_offset)
-            date_iso = target_dt.strftime("%Y-%m-%d")
-            day_num = str(target_dt.day)
-
-            day_selectors = [
-                f"[data-date='{date_iso}']",
-                f"[aria-label*='{date_iso}']",
-                f"button:text-is('{day_num}')",
-                f"[role='gridcell']:text-is('{day_num}')",
-                f"[role='button']:text-is('{day_num}')",
-                f".calendar-day:text-is('{day_num}')",
-                f"xpath=//button[normalize-space(.)='{day_num}']",
-                f"xpath=//*[self::button or self::a or self::td][normalize-space(text())='{day_num}']",
-            ]
-            for sel in day_selectors:
-                try:
-                    day_el = page.locator(sel).first
-                    if day_el.count() > 0 and day_el.is_visible():
-                        day_el.dispatch_event("click")
-                        page.wait_for_timeout(1800)  # Wait for XHR availability request to fire
-                        break
-                except Exception:
-                    continue
-
-        # Parse FOYS availability payloads (rejecting Utrecht 'Pon Centre Court')
-        def walk_foys(node, court_name="Indoor Baan", date_str=now_nl.strftime("%Y-%m-%d")):
-            if isinstance(node, list):
-                for item in node:
-                    walk_foys(item, court_name, date_str)
-                return
-            if not isinstance(node, dict):
-                return
-
-            c_name = node.get("name") or node.get("courtName") or node.get("resourceName") or court_name
-            if isinstance(c_name, str) and "pon centre" in c_name.lower():
-                return  # Skip Utrecht default location
-
-            start_val = node.get("startTime") or node.get("start_time") or node.get("start")
-            is_avail = node.get("available", node.get("isAvailable", True))
-            if isinstance(start_val, str) and is_avail is True:
-                iso_m = re.search(r"(\d{4}-\d{2}-\d{2})[T ](\d{2}:\d{2})", start_val)
-                if iso_m:
+                for slot in item.get("timeSlots", []) or []:
+                    if not isinstance(slot, dict) or slot.get("isAvailable") is not True:
+                        continue
+                    start_val = slot.get("startTime") or slot.get("start_time") or slot.get("start")
+                    if not isinstance(start_val, str):
+                        continue
+                    iso_m = re.search(r"(\d{4}-\d{2}-\d{2})[T ](\d{2}:\d{2})", start_val)
+                    if not iso_m:
+                        continue
                     d_s, t_s = iso_m.group(1), iso_m.group(2)
                     try:
                         slot_dt = datetime.strptime(f"{d_s} {t_s}", "%Y-%m-%d %H:%M").replace(tzinfo=TZ_NL)
                         if slot_dt <= now_nl:
-                            return
+                            continue
                     except Exception:
                         pass
-                    dur = parse_duration(node.get("duration") or 60)
+                    dur = parse_duration(slot.get("duration") or 60)
                     if 420 <= time_to_mins(t_s) <= 1380 and dur in (30, 60, 90, 120):
                         blocks.append({
                             "venueId": venue_id,
@@ -219,22 +174,10 @@ def scrape_peakz_location(context, venue_id, location_label, expected_courts):
                             "time": t_s,
                             "duration": dur,
                             "courtName": str(c_name),
-                            "price": parse_price(node.get("price") or node.get("amount")),
+                            "price": parse_price(slot.get("price") or slot.get("amount")),
                         })
 
-            for v in node.values():
-                if isinstance(v, (dict, list)):
-                    walk_foys(v, c_name, date_str)
-
-        for _, payload in captured:
-            walk_foys(payload)
-
-    except Exception as e:
-        print(f"[Peakz] Error for {venue_id}: {e}")
-    finally:
-        page.close()
-
-    print(f"[Peakz] {venue_id}: extracted {len(blocks)} valid court blocks")
+    print(f"[Peakz] {venue_id}: extracted {len(blocks)} valid court blocks across {DAYS_AHEAD} days")
     return blocks
 
 
@@ -361,36 +304,43 @@ def build_slot_map(raw_blocks):
 
     aggregated = defaultdict(lambda: {"courts": set(), "prices": []})
     for (venue_id, date_str, court_name), blocks in by_court.items():
-        blocks.sort(key=lambda x: time_to_mins(x["time"]))
-        start_map = {
-            time_to_mins(b["time"]): (parse_duration(b.get("duration")), float(b.get("price") or 0))
-            for b in blocks
-        }
+        dur_map = {}
+        for b in blocks:
+            sm = time_to_mins(b["time"])
+            d = parse_duration(b.get("duration"))
+            p = float(b.get("price") or 0)
+            if (sm, d) not in dur_map or p > 0:
+                dur_map[(sm, d)] = p
 
-        for start_m, (first_dur, first_price) in start_map.items():
-            # If a platform gives a 90m or 120m contiguous block, shorter durations also fit
-            if first_dur in (60, 90, 120):
-                for target_dur in (60, 90, 120):
-                    if target_dur <= first_dur:
-                        key = (venue_id, date_str, mins_to_time(start_m), target_dur)
-                        aggregated[key]["courts"].add(court_name)
-                        if first_price > 0:
-                            aggregated[key]["prices"].append(round(first_price * (target_dur / first_dur), 2))
-            elif first_dur == 30:
-                for target_dur in (60, 90, 120):
-                    steps = target_dur // 30
-                    total_p = 0.0
-                    ok = True
-                    for s in range(steps):
-                        if (start_m + s * 30) not in start_map:
-                            ok = False
-                            break
-                        total_p += start_map[start_m + s * 30][1]
-                    if ok:
-                        key = (venue_id, date_str, mins_to_time(start_m), target_dur)
-                        aggregated[key]["courts"].add(court_name)
-                        if total_p > 0:
-                            aggregated[key]["prices"].append(total_p)
+        start_times = sorted({sm for (sm, _) in dur_map})
+        for start_m in start_times:
+            for target_dur in (60, 90, 120):
+                if (start_m, target_dur) in dur_map:
+                    key = (venue_id, date_str, mins_to_time(start_m), target_dur)
+                    aggregated[key]["courts"].add(court_name)
+                    p = dur_map[(start_m, target_dur)]
+                    if p > 0:
+                        aggregated[key]["prices"].append(p)
+                    continue
+
+                # Fallback 1: derive from a longer contiguous block (90 or 120)
+                longer = next((ld for ld in (90, 120) if ld > target_dur and (start_m, ld) in dur_map), None)
+                if longer is not None:
+                    key = (venue_id, date_str, mins_to_time(start_m), target_dur)
+                    aggregated[key]["courts"].add(court_name)
+                    lp = dur_map[(start_m, longer)]
+                    if lp > 0:
+                        aggregated[key]["prices"].append(round(lp * (target_dur / longer), 2))
+                    continue
+
+                # Fallback 2: stitch contiguous 30-min blocks
+                steps = target_dur // 30
+                if all((start_m + s * 30, 30) in dur_map for s in range(steps)):
+                    key = (venue_id, date_str, mins_to_time(start_m), target_dur)
+                    aggregated[key]["courts"].add(court_name)
+                    total_p = sum(dur_map[(start_m + s * 30, 30)] for s in range(steps))
+                    if total_p > 0:
+                        aggregated[key]["prices"].append(round(total_p, 2))
 
     slots_out = {}
     for (venue_id, date_str, time_str, dur), info in aggregated.items():

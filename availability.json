@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T01:00:17.885208+00:00",
+  "updatedAt": "2026-12-17T06:55:43.366121+00:00",
   "source": "GitHub Actions Live Sync",
   "clubStatus": {
     "padellers_vhv": "portal_only",
@@ -19414,6 +19414,17 @@
       "isPeak": true,
       "availableCourtNames": [
         "Baan 5"
+      ],
+      "supported": true
+    },
+    "peakz_vijfkamp_2026-12-19_10:30_60": {
+      "openCourts": 1,
+      "maxCourts": 7,
+      "totalPrice": 38.0,
+      "perPlayerPrice": 9.5,
+      "isPeak": false,
+      "availableCourtNames": [
+        "Baan 6"
       ],
       "supported": true
     },

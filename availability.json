@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T00:16:08.147734+00:00",
+  "updatedAt": "2026-12-27T06:12:31.839189+00:00",
   "source": "GitHub Actions Live Sync",
   "clubStatus": {
     "padellers_vhv": "portal_only",
@@ -17113,27 +17113,25 @@
       "supported": true
     },
     "peakz_vijfkamp_2026-12-27_21:00_60": {
-      "openCourts": 3,
+      "openCourts": 2,
       "maxCourts": 7,
       "totalPrice": 35.0,
       "perPlayerPrice": 8.75,
       "isPeak": true,
       "availableCourtNames": [
         "Baan 2",
-        "Baan 3 | 🎥",
         "Baan 6"
       ],
       "supported": true
     },
     "peakz_vijfkamp_2026-12-27_21:00_90": {
-      "openCourts": 3,
+      "openCourts": 2,
       "maxCourts": 7,
       "totalPrice": 52.5,
       "perPlayerPrice": 13.12,
       "isPeak": true,
       "availableCourtNames": [
         "Baan 2",
-        "Baan 3 | 🎥",
         "Baan 6"
       ],
       "supported": true
@@ -26626,7 +26624,7 @@
       "supported": true
     },
     "peakz_vijfkamp_2027-01-16_11:30_60": {
-      "openCourts": 4,
+      "openCourts": 3,
       "maxCourts": 7,
       "totalPrice": 39.0,
       "perPlayerPrice": 9.75,
@@ -26634,13 +26632,12 @@
       "availableCourtNames": [
         "Baan 1 | 🎥",
         "Baan 4 Mollie",
-        "Baan 5",
         "Baan 6"
       ],
       "supported": true
     },
     "peakz_vijfkamp_2027-01-16_11:30_90": {
-      "openCourts": 4,
+      "openCourts": 3,
       "maxCourts": 7,
       "totalPrice": 58.5,
       "perPlayerPrice": 14.62,
@@ -26648,13 +26645,12 @@
       "availableCourtNames": [
         "Baan 1 | 🎥",
         "Baan 4 Mollie",
-        "Baan 5",
         "Baan 6"
       ],
       "supported": true
     },
     "peakz_vijfkamp_2027-01-16_12:30_60": {
-      "openCourts": 4,
+      "openCourts": 3,
       "maxCourts": 7,
       "totalPrice": 39.0,
       "perPlayerPrice": 9.75,
@@ -26662,13 +26658,12 @@
       "availableCourtNames": [
         "Baan 1 | 🎥",
         "Baan 4 Mollie",
-        "Baan 5",
         "Baan 6"
       ],
       "supported": true
     },
     "peakz_vijfkamp_2027-01-16_12:30_90": {
-      "openCourts": 4,
+      "openCourts": 3,
       "maxCourts": 7,
       "totalPrice": 58.5,
       "perPlayerPrice": 14.62,
@@ -26676,7 +26671,6 @@
       "availableCourtNames": [
         "Baan 1 | 🎥",
         "Baan 4 Mollie",
-        "Baan 5",
         "Baan 6"
       ],
       "supported": true
@@ -27437,40 +27431,37 @@
       "supported": true
     },
     "peakz_vijfkamp_2027-01-16_10:30_60": {
-      "openCourts": 3,
+      "openCourts": 2,
       "maxCourts": 7,
       "totalPrice": 39.0,
       "perPlayerPrice": 9.75,
       "isPeak": false,
       "availableCourtNames": [
         "Baan 4 Mollie",
-        "Baan 5",
         "Baan 6"
       ],
       "supported": true
     },
     "peakz_vijfkamp_2027-01-16_10:30_90": {
-      "openCourts": 3,
+      "openCourts": 2,
       "maxCourts": 7,
       "totalPrice": 58.5,
       "perPlayerPrice": 14.62,
       "isPeak": false,
       "availableCourtNames": [
         "Baan 4 Mollie",
-        "Baan 5",
         "Baan 6"
       ],
       "supported": true
     },
     "peakz_vijfkamp_2027-01-16_10:30_120": {
-      "openCourts": 3,
+      "openCourts": 2,
       "maxCourts": 7,
       "totalPrice": 78.0,
       "perPlayerPrice": 19.5,
       "isPeak": false,
       "availableCourtNames": [
         "Baan 4 Mollie",
-        "Baan 5",
         "Baan 6"
       ],
       "supported": true
@@ -27512,13 +27503,12 @@
       "supported": true
     },
     "peakz_vijfkamp_2027-01-16_11:30_120": {
-      "openCourts": 2,
+      "openCourts": 1,
       "maxCourts": 7,
       "totalPrice": 78.0,
       "perPlayerPrice": 19.5,
       "isPeak": false,
       "availableCourtNames": [
-        "Baan 5",
         "Baan 6"
       ],
       "supported": true

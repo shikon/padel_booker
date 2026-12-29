@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T03:50:20.254629+00:00",
+  "updatedAt": "2026-12-29T11:51:48.973002+00:00",
   "source": "GitHub Actions Live Sync",
   "clubStatus": {
     "padellers_vhv": "portal_only",
@@ -9,48 +9,45 @@
   },
   "slots": {
     "peakz_beurs_2026-12-29_14:30_60": {
-      "openCourts": 3,
+      "openCourts": 2,
       "maxCourts": 8,
       "totalPrice": 28.0,
       "perPlayerPrice": 7.0,
       "isPeak": false,
       "availableCourtNames": [
         "Baan 1 | 🎥",
-        "Baan 2 Mollie",
-        "Baan 8"
+        "Baan 2 Mollie"
       ],
       "supported": true
     },
     "peakz_beurs_2026-12-29_17:00_60": {
-      "openCourts": 4,
+      "openCourts": 3,
       "maxCourts": 8,
       "totalPrice": 43.5,
       "perPlayerPrice": 10.88,
       "isPeak": true,
       "availableCourtNames": [
         "Baan 1 | 🎥",
-        "Baan 5 | 🎥",
         "Baan 7",
         "Baan 8"
       ],
       "supported": true
     },
     "peakz_beurs_2026-12-29_17:00_90": {
-      "openCourts": 4,
+      "openCourts": 3,
       "maxCourts": 8,
       "totalPrice": 65.25,
       "perPlayerPrice": 16.31,
       "isPeak": true,
       "availableCourtNames": [
         "Baan 1 | 🎥",
-        "Baan 5 | 🎥",
         "Baan 7",
         "Baan 8"
       ],
       "supported": true
     },
     "peakz_beurs_2026-12-29_22:00_60": {
-      "openCourts": 4,
+      "openCourts": 3,
       "maxCourts": 8,
       "totalPrice": 35.0,
       "perPlayerPrice": 8.75,
@@ -58,13 +55,12 @@
       "availableCourtNames": [
         "Baan 1 | 🎥",
         "Baan 5 | 🎥",
-        "Baan 6",
-        "Baan 8"
+        "Baan 6"
       ],
       "supported": true
     },
     "peakz_beurs_2026-12-29_22:00_90": {
-      "openCourts": 4,
+      "openCourts": 3,
       "maxCourts": 8,
       "totalPrice": 52.5,
       "perPlayerPrice": 13.12,
@@ -72,13 +68,12 @@
       "availableCourtNames": [
         "Baan 1 | 🎥",
         "Baan 5 | 🎥",
-        "Baan 6",
-        "Baan 8"
+        "Baan 6"
       ],
       "supported": true
     },
     "peakz_beurs_2026-12-29_22:00_120": {
-      "openCourts": 4,
+      "openCourts": 3,
       "maxCourts": 8,
       "totalPrice": 70.0,
       "perPlayerPrice": 17.5,
@@ -86,8 +81,7 @@
       "availableCourtNames": [
         "Baan 1 | 🎥",
         "Baan 5 | 🎥",
-        "Baan 6",
-        "Baan 8"
+        "Baan 6"
       ],
       "supported": true
     },
@@ -103,19 +97,6 @@
         "Baan 5 | 🎥",
         "Baan 6",
         "Baan 7",
-        "Baan 8"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-29_10:30_60": {
-      "openCourts": 3,
-      "maxCourts": 8,
-      "totalPrice": 35.0,
-      "perPlayerPrice": 8.75,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 2 Mollie",
-        "Baan 3",
         "Baan 8"
       ],
       "supported": true
@@ -146,171 +127,38 @@
       ],
       "supported": true
     },
-    "peakz_beurs_2026-12-29_10:30_90": {
-      "openCourts": 2,
-      "maxCourts": 8,
-      "totalPrice": 49.0,
-      "perPlayerPrice": 12.25,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 3",
-        "Baan 8"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-29_10:30_120": {
-      "openCourts": 2,
-      "maxCourts": 8,
-      "totalPrice": 63.0,
-      "perPlayerPrice": 15.75,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 3",
-        "Baan 8"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-29_11:30_60": {
-      "openCourts": 3,
-      "maxCourts": 8,
-      "totalPrice": 28.0,
-      "perPlayerPrice": 7.0,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 3",
-        "Baan 7",
-        "Baan 8"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-29_11:30_90": {
-      "openCourts": 3,
-      "maxCourts": 8,
-      "totalPrice": 42.0,
-      "perPlayerPrice": 10.5,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 3",
-        "Baan 7",
-        "Baan 8"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-29_11:30_120": {
-      "openCourts": 2,
-      "maxCourts": 8,
-      "totalPrice": 56.0,
-      "perPlayerPrice": 14.0,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 3",
-        "Baan 8"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-29_12:00_60": {
-      "openCourts": 3,
-      "maxCourts": 8,
-      "totalPrice": 28.0,
-      "perPlayerPrice": 7.0,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 3",
-        "Baan 4",
-        "Baan 8"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-29_12:00_90": {
-      "openCourts": 3,
-      "maxCourts": 8,
-      "totalPrice": 42.0,
-      "perPlayerPrice": 10.5,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 3",
-        "Baan 4",
-        "Baan 8"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-29_12:30_60": {
-      "openCourts": 4,
-      "maxCourts": 8,
-      "totalPrice": 28.0,
-      "perPlayerPrice": 7.0,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 3",
-        "Baan 4",
-        "Baan 7",
-        "Baan 8"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-29_12:30_90": {
-      "openCourts": 4,
-      "maxCourts": 8,
-      "totalPrice": 42.0,
-      "perPlayerPrice": 10.5,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 3",
-        "Baan 4",
-        "Baan 7",
-        "Baan 8"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-29_12:30_120": {
-      "openCourts": 2,
-      "maxCourts": 8,
-      "totalPrice": 56.0,
-      "perPlayerPrice": 14.0,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 3",
-        "Baan 8"
-      ],
-      "supported": true
-    },
     "peakz_beurs_2026-12-29_13:00_60": {
-      "openCourts": 5,
+      "openCourts": 3,
       "maxCourts": 8,
       "totalPrice": 28.0,
       "perPlayerPrice": 7.0,
       "isPeak": false,
       "availableCourtNames": [
         "Baan 3",
-        "Baan 4",
         "Baan 5 | 🎥",
-        "Baan 7",
-        "Baan 8"
+        "Baan 7"
       ],
       "supported": true
     },
     "peakz_beurs_2026-12-29_13:00_90": {
-      "openCourts": 2,
+      "openCourts": 1,
       "maxCourts": 8,
       "totalPrice": 42.0,
       "perPlayerPrice": 10.5,
       "isPeak": false,
       "availableCourtNames": [
-        "Baan 3",
-        "Baan 8"
+        "Baan 3"
       ],
       "supported": true
     },
     "peakz_beurs_2026-12-29_13:30_60": {
-      "openCourts": 3,
+      "openCourts": 1,
       "maxCourts": 8,
       "totalPrice": 28.0,
       "perPlayerPrice": 7.0,
       "isPeak": false,
       "availableCourtNames": [
-        "Baan 3",
-        "Baan 6",
-        "Baan 8"
+        "Baan 3"
       ],
       "supported": true
     },
@@ -328,63 +176,15 @@
       "supported": true
     },
     "peakz_beurs_2026-12-29_18:00_60": {
-      "openCourts": 5,
+      "openCourts": 4,
       "maxCourts": 8,
       "totalPrice": 43.5,
       "perPlayerPrice": 10.88,
       "isPeak": true,
       "availableCourtNames": [
         "Baan 3",
-        "Baan 5 | 🎥",
         "Baan 6",
         "Baan 7",
-        "Baan 8"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-29_11:00_60": {
-      "openCourts": 3,
-      "maxCourts": 8,
-      "totalPrice": 31.5,
-      "perPlayerPrice": 7.88,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 4",
-        "Baan 5 | 🎥",
-        "Baan 6"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-29_11:00_90": {
-      "openCourts": 1,
-      "maxCourts": 8,
-      "totalPrice": 45.5,
-      "perPlayerPrice": 11.38,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 4"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-29_11:00_120": {
-      "openCourts": 1,
-      "maxCourts": 8,
-      "totalPrice": 59.5,
-      "perPlayerPrice": 14.88,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 4"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-29_12:00_120": {
-      "openCourts": 2,
-      "maxCourts": 8,
-      "totalPrice": 56.0,
-      "perPlayerPrice": 14.0,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 4",
         "Baan 8"
       ],
       "supported": true
@@ -444,134 +244,6 @@
       ],
       "supported": true
     },
-    "peakz_beurs_2026-12-29_09:00_60": {
-      "openCourts": 3,
-      "maxCourts": 8,
-      "totalPrice": 28.0,
-      "perPlayerPrice": 7.0,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 5 | 🎥",
-        "Baan 6",
-        "Baan 7"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-29_16:00_90": {
-      "openCourts": 1,
-      "maxCourts": 8,
-      "totalPrice": 59.75,
-      "perPlayerPrice": 14.94,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 5 | 🎥"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-29_16:00_120": {
-      "openCourts": 1,
-      "maxCourts": 8,
-      "totalPrice": 81.5,
-      "perPlayerPrice": 20.38,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 5 | 🎥"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-29_17:30_60": {
-      "openCourts": 2,
-      "maxCourts": 8,
-      "totalPrice": 43.5,
-      "perPlayerPrice": 10.88,
-      "isPeak": true,
-      "availableCourtNames": [
-        "Baan 5 | 🎥",
-        "Baan 6"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-29_17:30_90": {
-      "openCourts": 2,
-      "maxCourts": 8,
-      "totalPrice": 65.25,
-      "perPlayerPrice": 16.31,
-      "isPeak": true,
-      "availableCourtNames": [
-        "Baan 5 | 🎥",
-        "Baan 6"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-29_17:30_120": {
-      "openCourts": 1,
-      "maxCourts": 8,
-      "totalPrice": 87.0,
-      "perPlayerPrice": 21.75,
-      "isPeak": true,
-      "availableCourtNames": [
-        "Baan 5 | 🎥"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-29_18:00_90": {
-      "openCourts": 2,
-      "maxCourts": 8,
-      "totalPrice": 65.25,
-      "perPlayerPrice": 16.31,
-      "isPeak": true,
-      "availableCourtNames": [
-        "Baan 5 | 🎥",
-        "Baan 8"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-29_18:30_60": {
-      "openCourts": 2,
-      "maxCourts": 8,
-      "totalPrice": 43.5,
-      "perPlayerPrice": 10.88,
-      "isPeak": true,
-      "availableCourtNames": [
-        "Baan 5 | 🎥",
-        "Baan 8"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-29_13:30_90": {
-      "openCourts": 2,
-      "maxCourts": 8,
-      "totalPrice": 42.0,
-      "perPlayerPrice": 10.5,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 6",
-        "Baan 8"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-29_16:30_60": {
-      "openCourts": 1,
-      "maxCourts": 8,
-      "totalPrice": 40.75,
-      "perPlayerPrice": 10.19,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 6"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-29_16:30_90": {
-      "openCourts": 1,
-      "maxCourts": 8,
-      "totalPrice": 62.5,
-      "perPlayerPrice": 15.62,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 6"
-      ],
-      "supported": true
-    },
     "peakz_beurs_2026-12-29_17:00_120": {
       "openCourts": 1,
       "maxCourts": 8,
@@ -583,34 +255,23 @@
       ],
       "supported": true
     },
-    "peakz_beurs_2026-12-29_13:30_120": {
+    "peakz_beurs_2026-12-29_18:00_90": {
       "openCourts": 1,
       "maxCourts": 8,
-      "totalPrice": 56.0,
-      "perPlayerPrice": 14.0,
-      "isPeak": false,
+      "totalPrice": 65.25,
+      "perPlayerPrice": 16.31,
+      "isPeak": true,
       "availableCourtNames": [
         "Baan 8"
       ],
       "supported": true
     },
-    "peakz_beurs_2026-12-29_14:00_60": {
+    "peakz_beurs_2026-12-29_18:30_60": {
       "openCourts": 1,
       "maxCourts": 8,
-      "totalPrice": 28.0,
-      "perPlayerPrice": 7.0,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 8"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-29_14:00_90": {
-      "openCourts": 1,
-      "maxCourts": 8,
-      "totalPrice": 42.0,
-      "perPlayerPrice": 10.5,
-      "isPeak": false,
+      "totalPrice": 43.5,
+      "perPlayerPrice": 10.88,
+      "isPeak": true,
       "availableCourtNames": [
         "Baan 8"
       ],
@@ -634,40 +295,37 @@
       "supported": true
     },
     "peakz_beurs_2026-12-30_08:00_90": {
-      "openCourts": 3,
+      "openCourts": 2,
       "maxCourts": 8,
       "totalPrice": 42.0,
       "perPlayerPrice": 10.5,
       "isPeak": false,
       "availableCourtNames": [
         "Baan 1 | 🎥",
-        "Baan 2 Mollie",
-        "Baan 4"
+        "Baan 2 Mollie"
       ],
       "supported": true
     },
     "peakz_beurs_2026-12-30_08:30_60": {
-      "openCourts": 3,
+      "openCourts": 2,
       "maxCourts": 8,
       "totalPrice": 28.0,
       "perPlayerPrice": 7.0,
       "isPeak": false,
       "availableCourtNames": [
         "Baan 1 | 🎥",
-        "Baan 2 Mollie",
-        "Baan 4"
+        "Baan 2 Mollie"
       ],
       "supported": true
     },
     "peakz_beurs_2026-12-30_10:30_60": {
-      "openCourts": 3,
+      "openCourts": 2,
       "maxCourts": 8,
       "totalPrice": 35.0,
       "perPlayerPrice": 8.75,
       "isPeak": false,
       "availableCourtNames": [
         "Baan 1 | 🎥",
-        "Baan 4",
         "Baan 5 | 🎥"
       ],
       "supported": true
@@ -700,105 +358,95 @@
       "supported": true
     },
     "peakz_beurs_2026-12-30_22:30_60": {
-      "openCourts": 5,
+      "openCourts": 3,
       "maxCourts": 8,
       "totalPrice": 35.0,
       "perPlayerPrice": 8.75,
       "isPeak": false,
       "availableCourtNames": [
         "Baan 1 | 🎥",
-        "Baan 3",
         "Baan 4",
-        "Baan 7",
-        "Baan 8"
+        "Baan 7"
       ],
       "supported": true
     },
     "peakz_beurs_2026-12-30_22:30_90": {
-      "openCourts": 5,
+      "openCourts": 3,
       "maxCourts": 8,
       "totalPrice": 52.5,
       "perPlayerPrice": 13.12,
       "isPeak": false,
       "availableCourtNames": [
         "Baan 1 | 🎥",
-        "Baan 3",
         "Baan 4",
-        "Baan 7",
-        "Baan 8"
+        "Baan 7"
       ],
       "supported": true
     },
     "peakz_beurs_2026-12-30_08:00_120": {
-      "openCourts": 2,
+      "openCourts": 1,
       "maxCourts": 8,
       "totalPrice": 56.0,
       "perPlayerPrice": 14.0,
       "isPeak": false,
       "availableCourtNames": [
-        "Baan 2 Mollie",
-        "Baan 4"
+        "Baan 2 Mollie"
       ],
       "supported": true
     },
     "peakz_beurs_2026-12-30_08:30_90": {
-      "openCourts": 2,
+      "openCourts": 1,
       "maxCourts": 8,
       "totalPrice": 42.0,
       "perPlayerPrice": 10.5,
       "isPeak": false,
       "availableCourtNames": [
-        "Baan 2 Mollie",
-        "Baan 4"
+        "Baan 2 Mollie"
       ],
       "supported": true
     },
     "peakz_beurs_2026-12-30_09:00_60": {
-      "openCourts": 2,
+      "openCourts": 1,
       "maxCourts": 8,
       "totalPrice": 28.0,
       "perPlayerPrice": 7.0,
       "isPeak": false,
       "availableCourtNames": [
-        "Baan 2 Mollie",
-        "Baan 4"
+        "Baan 2 Mollie"
       ],
       "supported": true
     },
     "peakz_beurs_2026-12-30_11:30_60": {
-      "openCourts": 2,
+      "openCourts": 1,
       "maxCourts": 8,
       "totalPrice": 28.0,
       "perPlayerPrice": 7.0,
       "isPeak": false,
       "availableCourtNames": [
-        "Baan 2 Mollie",
-        "Baan 4"
+        "Baan 2 Mollie"
       ],
       "supported": true
     },
     "peakz_beurs_2026-12-30_11:30_90": {
-      "openCourts": 2,
+      "openCourts": 1,
       "maxCourts": 8,
       "totalPrice": 42.0,
       "perPlayerPrice": 10.5,
       "isPeak": false,
       "availableCourtNames": [
-        "Baan 2 Mollie",
-        "Baan 4"
+        "Baan 2 Mollie"
       ],
       "supported": true
     },
     "peakz_beurs_2026-12-30_12:30_60": {
-      "openCourts": 3,
+      "openCourts": 2,
       "maxCourts": 8,
       "totalPrice": 28.0,
       "perPlayerPrice": 7.0,
       "isPeak": false,
       "availableCourtNames": [
         "Baan 2 Mollie",
-        "Baan 3",
-        "Baan 4"
+        "Baan 3"
       ],
       "supported": true
     },
@@ -815,14 +463,13 @@
       "supported": true
     },
     "peakz_beurs_2026-12-30_17:00_90": {
-      "openCourts": 3,
+      "openCourts": 2,
       "maxCourts": 8,
       "totalPrice": 65.25,
       "perPlayerPrice": 16.31,
       "isPeak": true,
       "availableCourtNames": [
         "Baan 2 Mollie",
-        "Baan 4",
         "Baan 6"
       ],
       "supported": true
@@ -882,186 +529,6 @@
       ],
       "supported": true
     },
-    "peakz_beurs_2026-12-30_21:30_60": {
-      "openCourts": 3,
-      "maxCourts": 8,
-      "totalPrice": 39.25,
-      "perPlayerPrice": 9.81,
-      "isPeak": true,
-      "availableCourtNames": [
-        "Baan 3",
-        "Baan 7",
-        "Baan 8"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-30_21:30_90": {
-      "openCourts": 3,
-      "maxCourts": 8,
-      "totalPrice": 56.75,
-      "perPlayerPrice": 14.19,
-      "isPeak": true,
-      "availableCourtNames": [
-        "Baan 3",
-        "Baan 7",
-        "Baan 8"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-30_08:30_120": {
-      "openCourts": 1,
-      "maxCourts": 8,
-      "totalPrice": 59.5,
-      "perPlayerPrice": 14.88,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 4"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-30_09:00_90": {
-      "openCourts": 1,
-      "maxCourts": 8,
-      "totalPrice": 45.5,
-      "perPlayerPrice": 11.38,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 4"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-30_09:00_120": {
-      "openCourts": 1,
-      "maxCourts": 8,
-      "totalPrice": 63.0,
-      "perPlayerPrice": 15.75,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 4"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-30_09:30_60": {
-      "openCourts": 1,
-      "maxCourts": 8,
-      "totalPrice": 31.5,
-      "perPlayerPrice": 7.88,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 4"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-30_09:30_90": {
-      "openCourts": 1,
-      "maxCourts": 8,
-      "totalPrice": 49.0,
-      "perPlayerPrice": 12.25,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 4"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-30_09:30_120": {
-      "openCourts": 1,
-      "maxCourts": 8,
-      "totalPrice": 66.5,
-      "perPlayerPrice": 16.62,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 4"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-30_10:00_60": {
-      "openCourts": 1,
-      "maxCourts": 8,
-      "totalPrice": 35.0,
-      "perPlayerPrice": 8.75,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 4"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-30_10:00_90": {
-      "openCourts": 1,
-      "maxCourts": 8,
-      "totalPrice": 52.5,
-      "perPlayerPrice": 13.12,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 4"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-30_10:00_120": {
-      "openCourts": 1,
-      "maxCourts": 8,
-      "totalPrice": 66.5,
-      "perPlayerPrice": 16.62,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 4"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-30_10:30_90": {
-      "openCourts": 1,
-      "maxCourts": 8,
-      "totalPrice": 49.0,
-      "perPlayerPrice": 12.25,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 4"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-30_10:30_120": {
-      "openCourts": 1,
-      "maxCourts": 8,
-      "totalPrice": 63.0,
-      "perPlayerPrice": 15.75,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 4"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-30_11:00_60": {
-      "openCourts": 1,
-      "maxCourts": 8,
-      "totalPrice": 31.5,
-      "perPlayerPrice": 7.88,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 4"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-30_11:00_90": {
-      "openCourts": 1,
-      "maxCourts": 8,
-      "totalPrice": 45.5,
-      "perPlayerPrice": 11.38,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 4"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-30_11:30_120": {
-      "openCourts": 1,
-      "maxCourts": 8,
-      "totalPrice": 56.0,
-      "perPlayerPrice": 14.0,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 4"
-      ],
-      "supported": true
-    },
     "peakz_beurs_2026-12-30_12:00_60": {
       "openCourts": 3,
       "maxCourts": 8,
@@ -1088,40 +555,6 @@
       ],
       "supported": true
     },
-    "peakz_beurs_2026-12-30_18:00_60": {
-      "openCourts": 2,
-      "maxCourts": 8,
-      "totalPrice": 43.5,
-      "perPlayerPrice": 10.88,
-      "isPeak": true,
-      "availableCourtNames": [
-        "Baan 4",
-        "Baan 6"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-30_18:00_90": {
-      "openCourts": 1,
-      "maxCourts": 8,
-      "totalPrice": 65.25,
-      "perPlayerPrice": 16.31,
-      "isPeak": true,
-      "availableCourtNames": [
-        "Baan 4"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-30_18:30_60": {
-      "openCourts": 1,
-      "maxCourts": 8,
-      "totalPrice": 43.5,
-      "perPlayerPrice": 10.88,
-      "isPeak": true,
-      "availableCourtNames": [
-        "Baan 4"
-      ],
-      "supported": true
-    },
     "peakz_beurs_2026-12-30_15:00_60": {
       "openCourts": 1,
       "maxCourts": 8,
@@ -1138,6 +571,17 @@
       "maxCourts": 8,
       "totalPrice": 87.0,
       "perPlayerPrice": 21.75,
+      "isPeak": true,
+      "availableCourtNames": [
+        "Baan 6"
+      ],
+      "supported": true
+    },
+    "peakz_beurs_2026-12-30_18:00_60": {
+      "openCourts": 1,
+      "maxCourts": 8,
+      "totalPrice": 43.5,
+      "perPlayerPrice": 10.88,
       "isPeak": true,
       "availableCourtNames": [
         "Baan 6"
@@ -1257,6 +701,28 @@
       ],
       "supported": true
     },
+    "peakz_beurs_2026-12-30_21:30_60": {
+      "openCourts": 1,
+      "maxCourts": 8,
+      "totalPrice": 39.25,
+      "perPlayerPrice": 9.81,
+      "isPeak": true,
+      "availableCourtNames": [
+        "Baan 7"
+      ],
+      "supported": true
+    },
+    "peakz_beurs_2026-12-30_21:30_90": {
+      "openCourts": 1,
+      "maxCourts": 8,
+      "totalPrice": 56.75,
+      "perPlayerPrice": 14.19,
+      "isPeak": true,
+      "availableCourtNames": [
+        "Baan 7"
+      ],
+      "supported": true
+    },
     "peakz_beurs_2026-12-31_08:00_60": {
       "openCourts": 8,
       "maxCourts": 8,
@@ -1351,7 +817,7 @@
       "supported": true
     },
     "peakz_beurs_2026-12-31_13:30_60": {
-      "openCourts": 5,
+      "openCourts": 4,
       "maxCourts": 8,
       "totalPrice": 38.0,
       "perPlayerPrice": 9.5,
@@ -1359,7 +825,6 @@
       "availableCourtNames": [
         "Baan 1 | 🎥",
         "Baan 2 Mollie",
-        "Baan 5 | 🎥",
         "Baan 6",
         "Baan 8"
       ],
@@ -1394,7 +859,7 @@
       "supported": true
     },
     "peakz_beurs_2026-12-31_12:30_60": {
-      "openCourts": 7,
+      "openCourts": 6,
       "maxCourts": 8,
       "totalPrice": 38.0,
       "perPlayerPrice": 9.5,
@@ -1403,7 +868,6 @@
         "Baan 2 Mollie",
         "Baan 3",
         "Baan 4",
-        "Baan 5 | 🎥",
         "Baan 6",
         "Baan 7",
         "Baan 8"
@@ -1411,7 +875,7 @@
       "supported": true
     },
     "peakz_beurs_2026-12-31_12:30_90": {
-      "openCourts": 7,
+      "openCourts": 6,
       "maxCourts": 8,
       "totalPrice": 57.0,
       "perPlayerPrice": 14.25,
@@ -1420,7 +884,6 @@
         "Baan 2 Mollie",
         "Baan 3",
         "Baan 4",
-        "Baan 5 | 🎥",
         "Baan 6",
         "Baan 7",
         "Baan 8"
@@ -1524,14 +987,13 @@
       "supported": true
     },
     "peakz_beurs_2026-12-31_11:30_60": {
-      "openCourts": 5,
+      "openCourts": 4,
       "maxCourts": 8,
       "totalPrice": 38.0,
       "perPlayerPrice": 9.5,
       "isPeak": false,
       "availableCourtNames": [
         "Baan 4",
-        "Baan 5 | 🎥",
         "Baan 6",
         "Baan 7",
         "Baan 8"
@@ -1539,14 +1001,13 @@
       "supported": true
     },
     "peakz_beurs_2026-12-31_11:30_90": {
-      "openCourts": 5,
+      "openCourts": 4,
       "maxCourts": 8,
       "totalPrice": 57.0,
       "perPlayerPrice": 14.25,
       "isPeak": false,
       "availableCourtNames": [
         "Baan 4",
-        "Baan 5 | 🎥",
         "Baan 6",
         "Baan 7",
         "Baan 8"
@@ -1603,26 +1064,24 @@
       "supported": true
     },
     "peakz_beurs_2026-12-31_11:30_120": {
-      "openCourts": 3,
+      "openCourts": 2,
       "maxCourts": 8,
       "totalPrice": 76.0,
       "perPlayerPrice": 19.0,
       "isPeak": false,
       "availableCourtNames": [
-        "Baan 5 | 🎥",
         "Baan 6",
         "Baan 8"
       ],
       "supported": true
     },
     "peakz_beurs_2026-12-31_12:30_120": {
-      "openCourts": 3,
+      "openCourts": 2,
       "maxCourts": 8,
       "totalPrice": 76.0,
       "perPlayerPrice": 19.0,
       "isPeak": false,
       "availableCourtNames": [
-        "Baan 5 | 🎥",
         "Baan 6",
         "Baan 8"
       ],
@@ -2905,49 +2364,46 @@
       "supported": true
     },
     "peakz_beurs_2027-01-03_14:30_60": {
-      "openCourts": 4,
+      "openCourts": 3,
       "maxCourts": 8,
       "totalPrice": 39.0,
       "perPlayerPrice": 9.75,
       "isPeak": false,
       "availableCourtNames": [
         "Baan 1 | 🎥",
-        "Baan 6",
         "Baan 7",
         "Baan 8"
       ],
       "supported": true
     },
     "peakz_beurs_2027-01-03_14:30_90": {
-      "openCourts": 4,
+      "openCourts": 3,
       "maxCourts": 8,
       "totalPrice": 58.5,
       "perPlayerPrice": 14.62,
       "isPeak": false,
       "availableCourtNames": [
         "Baan 1 | 🎥",
-        "Baan 6",
         "Baan 7",
         "Baan 8"
       ],
       "supported": true
     },
     "peakz_beurs_2027-01-03_14:30_120": {
-      "openCourts": 4,
+      "openCourts": 3,
       "maxCourts": 8,
       "totalPrice": 78.0,
       "perPlayerPrice": 19.5,
       "isPeak": false,
       "availableCourtNames": [
         "Baan 1 | 🎥",
-        "Baan 6",
         "Baan 7",
         "Baan 8"
       ],
       "supported": true
     },
     "peakz_beurs_2027-01-03_15:30_60": {
-      "openCourts": 5,
+      "openCourts": 4,
       "maxCourts": 8,
       "totalPrice": 39.0,
       "perPlayerPrice": 9.75,
@@ -2955,14 +2411,13 @@
       "availableCourtNames": [
         "Baan 1 | 🎥",
         "Baan 5 | 🎥",
-        "Baan 6",
         "Baan 7",
         "Baan 8"
       ],
       "supported": true
     },
     "peakz_beurs_2027-01-03_15:30_90": {
-      "openCourts": 5,
+      "openCourts": 4,
       "maxCourts": 8,
       "totalPrice": 58.5,
       "perPlayerPrice": 14.62,
@@ -2970,14 +2425,13 @@
       "availableCourtNames": [
         "Baan 1 | 🎥",
         "Baan 5 | 🎥",
-        "Baan 6",
         "Baan 7",
         "Baan 8"
       ],
       "supported": true
     },
     "peakz_beurs_2027-01-03_15:30_120": {
-      "openCourts": 5,
+      "openCourts": 4,
       "maxCourts": 8,
       "totalPrice": 76.5,
       "perPlayerPrice": 19.12,
@@ -2985,7 +2439,6 @@
       "availableCourtNames": [
         "Baan 1 | 🎥",
         "Baan 5 | 🎥",
-        "Baan 6",
         "Baan 7",
         "Baan 8"
       ],
@@ -3622,28 +3075,26 @@
       "supported": true
     },
     "peakz_beurs_2027-01-03_13:00_90": {
-      "openCourts": 4,
+      "openCourts": 3,
       "maxCourts": 8,
       "totalPrice": 58.5,
       "perPlayerPrice": 14.62,
       "isPeak": false,
       "availableCourtNames": [
         "Baan 4",
-        "Baan 6",
         "Baan 7",
         "Baan 8"
       ],
       "supported": true
     },
     "peakz_beurs_2027-01-03_13:30_60": {
-      "openCourts": 4,
+      "openCourts": 3,
       "maxCourts": 8,
       "totalPrice": 39.0,
       "perPlayerPrice": 9.75,
       "isPeak": false,
       "availableCourtNames": [
         "Baan 4",
-        "Baan 6",
         "Baan 7",
         "Baan 8"
       ],
@@ -3873,84 +3324,6 @@
       ],
       "supported": true
     },
-    "peakz_beurs_2027-01-03_13:00_120": {
-      "openCourts": 3,
-      "maxCourts": 8,
-      "totalPrice": 78.0,
-      "perPlayerPrice": 19.5,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 6",
-        "Baan 7",
-        "Baan 8"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2027-01-03_13:30_90": {
-      "openCourts": 3,
-      "maxCourts": 8,
-      "totalPrice": 58.5,
-      "perPlayerPrice": 14.62,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 6",
-        "Baan 7",
-        "Baan 8"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2027-01-03_13:30_120": {
-      "openCourts": 3,
-      "maxCourts": 8,
-      "totalPrice": 78.0,
-      "perPlayerPrice": 19.5,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 6",
-        "Baan 7",
-        "Baan 8"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2027-01-03_14:00_60": {
-      "openCourts": 3,
-      "maxCourts": 8,
-      "totalPrice": 39.0,
-      "perPlayerPrice": 9.75,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 6",
-        "Baan 7",
-        "Baan 8"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2027-01-03_14:00_90": {
-      "openCourts": 3,
-      "maxCourts": 8,
-      "totalPrice": 58.5,
-      "perPlayerPrice": 14.62,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 6",
-        "Baan 7",
-        "Baan 8"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2027-01-03_14:00_120": {
-      "openCourts": 3,
-      "maxCourts": 8,
-      "totalPrice": 78.0,
-      "perPlayerPrice": 19.5,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 6",
-        "Baan 7",
-        "Baan 8"
-      ],
-      "supported": true
-    },
     "peakz_beurs_2027-01-03_15:00_60": {
       "openCourts": 3,
       "maxCourts": 8,
@@ -3985,6 +3358,78 @@
       "isPeak": false,
       "availableCourtNames": [
         "Baan 6",
+        "Baan 7",
+        "Baan 8"
+      ],
+      "supported": true
+    },
+    "peakz_beurs_2027-01-03_13:00_120": {
+      "openCourts": 2,
+      "maxCourts": 8,
+      "totalPrice": 78.0,
+      "perPlayerPrice": 19.5,
+      "isPeak": false,
+      "availableCourtNames": [
+        "Baan 7",
+        "Baan 8"
+      ],
+      "supported": true
+    },
+    "peakz_beurs_2027-01-03_13:30_90": {
+      "openCourts": 2,
+      "maxCourts": 8,
+      "totalPrice": 58.5,
+      "perPlayerPrice": 14.62,
+      "isPeak": false,
+      "availableCourtNames": [
+        "Baan 7",
+        "Baan 8"
+      ],
+      "supported": true
+    },
+    "peakz_beurs_2027-01-03_13:30_120": {
+      "openCourts": 2,
+      "maxCourts": 8,
+      "totalPrice": 78.0,
+      "perPlayerPrice": 19.5,
+      "isPeak": false,
+      "availableCourtNames": [
+        "Baan 7",
+        "Baan 8"
+      ],
+      "supported": true
+    },
+    "peakz_beurs_2027-01-03_14:00_60": {
+      "openCourts": 2,
+      "maxCourts": 8,
+      "totalPrice": 39.0,
+      "perPlayerPrice": 9.75,
+      "isPeak": false,
+      "availableCourtNames": [
+        "Baan 7",
+        "Baan 8"
+      ],
+      "supported": true
+    },
+    "peakz_beurs_2027-01-03_14:00_90": {
+      "openCourts": 2,
+      "maxCourts": 8,
+      "totalPrice": 58.5,
+      "perPlayerPrice": 14.62,
+      "isPeak": false,
+      "availableCourtNames": [
+        "Baan 7",
+        "Baan 8"
+      ],
+      "supported": true
+    },
+    "peakz_beurs_2027-01-03_14:00_120": {
+      "openCourts": 2,
+      "maxCourts": 8,
+      "totalPrice": 78.0,
+      "perPlayerPrice": 19.5,
+      "isPeak": false,
+      "availableCourtNames": [
         "Baan 7",
         "Baan 8"
       ],
@@ -6146,8 +5591,8 @@
     "peakz_beurs_2027-01-06_16:00_90": {
       "openCourts": 3,
       "maxCourts": 8,
-      "totalPrice": 62.0,
-      "perPlayerPrice": 15.5,
+      "totalPrice": 62.5,
+      "perPlayerPrice": 15.62,
       "isPeak": false,
       "availableCourtNames": [
         "Baan 2 Mollie",
@@ -6171,8 +5616,8 @@
     "peakz_beurs_2027-01-06_16:30_60": {
       "openCourts": 3,
       "maxCourts": 8,
-      "totalPrice": 42.33,
-      "perPlayerPrice": 10.58,
+      "totalPrice": 42.67,
+      "perPlayerPrice": 10.67,
       "isPeak": false,
       "availableCourtNames": [
         "Baan 2 Mollie",
@@ -6250,7 +5695,7 @@
       "supported": true
     },
     "peakz_beurs_2027-01-06_17:00_90": {
-      "openCourts": 4,
+      "openCourts": 3,
       "maxCourts": 8,
       "totalPrice": 67.5,
       "perPlayerPrice": 16.88,
@@ -6258,8 +5703,7 @@
       "availableCourtNames": [
         "Baan 3",
         "Baan 6",
-        "Baan 7",
-        "Baan 8"
+        "Baan 7"
       ],
       "supported": true
     },
@@ -6276,27 +5720,25 @@
       "supported": true
     },
     "peakz_beurs_2027-01-06_18:00_60": {
-      "openCourts": 3,
+      "openCourts": 2,
       "maxCourts": 8,
       "totalPrice": 45.0,
       "perPlayerPrice": 11.25,
       "isPeak": true,
       "availableCourtNames": [
         "Baan 3",
-        "Baan 7",
-        "Baan 8"
+        "Baan 7"
       ],
       "supported": true
     },
     "peakz_beurs_2027-01-06_15:30_120": {
-      "openCourts": 2,
+      "openCourts": 1,
       "maxCourts": 8,
       "totalPrice": 76.0,
       "perPlayerPrice": 19.0,
       "isPeak": false,
       "availableCourtNames": [
-        "Baan 4",
-        "Baan 8"
+        "Baan 4"
       ],
       "supported": true
     },
@@ -6430,72 +5872,6 @@
       "totalPrice": 68.0,
       "perPlayerPrice": 17.0,
       "isPeak": false,
-      "availableCourtNames": [
-        "Baan 8"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2027-01-06_16:30_120": {
-      "openCourts": 1,
-      "maxCourts": 8,
-      "totalPrice": 87.0,
-      "perPlayerPrice": 21.75,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 8"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2027-01-06_17:30_60": {
-      "openCourts": 1,
-      "maxCourts": 8,
-      "totalPrice": 45.0,
-      "perPlayerPrice": 11.25,
-      "isPeak": true,
-      "availableCourtNames": [
-        "Baan 8"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2027-01-06_17:30_90": {
-      "openCourts": 1,
-      "maxCourts": 8,
-      "totalPrice": 67.5,
-      "perPlayerPrice": 16.88,
-      "isPeak": true,
-      "availableCourtNames": [
-        "Baan 8"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2027-01-06_17:30_120": {
-      "openCourts": 1,
-      "maxCourts": 8,
-      "totalPrice": 90.0,
-      "perPlayerPrice": 22.5,
-      "isPeak": true,
-      "availableCourtNames": [
-        "Baan 8"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2027-01-06_18:00_90": {
-      "openCourts": 1,
-      "maxCourts": 8,
-      "totalPrice": 67.5,
-      "perPlayerPrice": 16.88,
-      "isPeak": true,
-      "availableCourtNames": [
-        "Baan 8"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2027-01-06_18:30_60": {
-      "openCourts": 1,
-      "maxCourts": 8,
-      "totalPrice": 45.0,
-      "perPlayerPrice": 11.25,
-      "isPeak": true,
       "availableCourtNames": [
         "Baan 8"
       ],
@@ -9756,81 +9132,6 @@
       ],
       "supported": true
     },
-    "peakz_beurs_2027-01-11_21:00_60": {
-      "openCourts": 2,
-      "maxCourts": 8,
-      "totalPrice": 45.0,
-      "perPlayerPrice": 11.25,
-      "isPeak": true,
-      "availableCourtNames": [
-        "Baan 1 | 🎥",
-        "Baan 2 Mollie"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2027-01-11_21:00_90": {
-      "openCourts": 2,
-      "maxCourts": 8,
-      "totalPrice": 63.0,
-      "perPlayerPrice": 15.75,
-      "isPeak": true,
-      "availableCourtNames": [
-        "Baan 1 | 🎥",
-        "Baan 2 Mollie"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2027-01-11_21:00_120": {
-      "openCourts": 2,
-      "maxCourts": 8,
-      "totalPrice": 81.0,
-      "perPlayerPrice": 20.25,
-      "isPeak": true,
-      "availableCourtNames": [
-        "Baan 1 | 🎥",
-        "Baan 2 Mollie"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2027-01-11_22:00_60": {
-      "openCourts": 3,
-      "maxCourts": 8,
-      "totalPrice": 36.0,
-      "perPlayerPrice": 9.0,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 1 | 🎥",
-        "Baan 2 Mollie",
-        "Baan 7"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2027-01-11_22:00_90": {
-      "openCourts": 3,
-      "maxCourts": 8,
-      "totalPrice": 54.0,
-      "perPlayerPrice": 13.5,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 1 | 🎥",
-        "Baan 2 Mollie",
-        "Baan 7"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2027-01-11_22:00_120": {
-      "openCourts": 3,
-      "maxCourts": 8,
-      "totalPrice": 72.0,
-      "perPlayerPrice": 18.0,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 1 | 🎥",
-        "Baan 2 Mollie",
-        "Baan 7"
-      ],
-      "supported": true
-    },
     "peakz_beurs_2027-01-11_22:30_60": {
       "openCourts": 6,
       "maxCourts": 8,
@@ -9859,24 +9160,6 @@
         "Baan 3",
         "Baan 4",
         "Baan 6",
-        "Baan 8"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2027-01-11_23:00_60": {
-      "openCourts": 8,
-      "maxCourts": 8,
-      "totalPrice": 36.0,
-      "perPlayerPrice": 9.0,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 1 | 🎥",
-        "Baan 2 Mollie",
-        "Baan 3",
-        "Baan 4",
-        "Baan 5 | 🎥",
-        "Baan 6",
-        "Baan 7",
         "Baan 8"
       ],
       "supported": true
@@ -10004,6 +9287,92 @@
       "isPeak": false,
       "availableCourtNames": [
         "Baan 2 Mollie",
+        "Baan 8"
+      ],
+      "supported": true
+    },
+    "peakz_beurs_2027-01-11_21:00_60": {
+      "openCourts": 1,
+      "maxCourts": 8,
+      "totalPrice": 45.0,
+      "perPlayerPrice": 11.25,
+      "isPeak": true,
+      "availableCourtNames": [
+        "Baan 2 Mollie"
+      ],
+      "supported": true
+    },
+    "peakz_beurs_2027-01-11_21:00_90": {
+      "openCourts": 1,
+      "maxCourts": 8,
+      "totalPrice": 63.0,
+      "perPlayerPrice": 15.75,
+      "isPeak": true,
+      "availableCourtNames": [
+        "Baan 2 Mollie"
+      ],
+      "supported": true
+    },
+    "peakz_beurs_2027-01-11_21:00_120": {
+      "openCourts": 1,
+      "maxCourts": 8,
+      "totalPrice": 81.0,
+      "perPlayerPrice": 20.25,
+      "isPeak": true,
+      "availableCourtNames": [
+        "Baan 2 Mollie"
+      ],
+      "supported": true
+    },
+    "peakz_beurs_2027-01-11_22:00_60": {
+      "openCourts": 2,
+      "maxCourts": 8,
+      "totalPrice": 36.0,
+      "perPlayerPrice": 9.0,
+      "isPeak": false,
+      "availableCourtNames": [
+        "Baan 2 Mollie",
+        "Baan 7"
+      ],
+      "supported": true
+    },
+    "peakz_beurs_2027-01-11_22:00_90": {
+      "openCourts": 2,
+      "maxCourts": 8,
+      "totalPrice": 54.0,
+      "perPlayerPrice": 13.5,
+      "isPeak": false,
+      "availableCourtNames": [
+        "Baan 2 Mollie",
+        "Baan 7"
+      ],
+      "supported": true
+    },
+    "peakz_beurs_2027-01-11_22:00_120": {
+      "openCourts": 2,
+      "maxCourts": 8,
+      "totalPrice": 72.0,
+      "perPlayerPrice": 18.0,
+      "isPeak": false,
+      "availableCourtNames": [
+        "Baan 2 Mollie",
+        "Baan 7"
+      ],
+      "supported": true
+    },
+    "peakz_beurs_2027-01-11_23:00_60": {
+      "openCourts": 7,
+      "maxCourts": 8,
+      "totalPrice": 36.0,
+      "perPlayerPrice": 9.0,
+      "isPeak": false,
+      "availableCourtNames": [
+        "Baan 2 Mollie",
+        "Baan 3",
+        "Baan 4",
+        "Baan 5 | 🎥",
+        "Baan 6",
+        "Baan 7",
         "Baan 8"
       ],
       "supported": true
@@ -12079,62 +11448,6 @@
       ],
       "supported": true
     },
-    "peakz_beurs_2027-01-13_18:00_90": {
-      "openCourts": 1,
-      "maxCourts": 8,
-      "totalPrice": 67.5,
-      "perPlayerPrice": 16.88,
-      "isPeak": true,
-      "availableCourtNames": [
-        "Baan 7"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2027-01-13_18:00_120": {
-      "openCourts": 1,
-      "maxCourts": 8,
-      "totalPrice": 90.0,
-      "perPlayerPrice": 22.5,
-      "isPeak": true,
-      "availableCourtNames": [
-        "Baan 7"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2027-01-13_18:30_60": {
-      "openCourts": 2,
-      "maxCourts": 8,
-      "totalPrice": 45.0,
-      "perPlayerPrice": 11.25,
-      "isPeak": true,
-      "availableCourtNames": [
-        "Baan 7",
-        "Baan 8"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2027-01-13_18:30_90": {
-      "openCourts": 1,
-      "maxCourts": 8,
-      "totalPrice": 67.5,
-      "perPlayerPrice": 16.88,
-      "isPeak": true,
-      "availableCourtNames": [
-        "Baan 7"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2027-01-13_19:00_60": {
-      "openCourts": 1,
-      "maxCourts": 8,
-      "totalPrice": 45.0,
-      "perPlayerPrice": 11.25,
-      "isPeak": true,
-      "availableCourtNames": [
-        "Baan 7"
-      ],
-      "supported": true
-    },
     "peakz_beurs_2027-01-13_12:00_120": {
       "openCourts": 1,
       "maxCourts": 8,
@@ -12163,6 +11476,17 @@
       "totalPrice": 43.5,
       "perPlayerPrice": 10.88,
       "isPeak": false,
+      "availableCourtNames": [
+        "Baan 8"
+      ],
+      "supported": true
+    },
+    "peakz_beurs_2027-01-13_18:30_60": {
+      "openCourts": 1,
+      "maxCourts": 8,
+      "totalPrice": 45.0,
+      "perPlayerPrice": 11.25,
+      "isPeak": true,
       "availableCourtNames": [
         "Baan 8"
       ],
@@ -16528,45 +15852,6 @@
       ],
       "supported": true
     },
-    "peakz_vijfkamp_2026-12-29_08:00_60": {
-      "openCourts": 5,
-      "maxCourts": 7,
-      "totalPrice": 28.0,
-      "perPlayerPrice": 7.0,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 1 | 🎥",
-        "Baan 2",
-        "Baan 3 | 🎥",
-        "Baan 4 Mollie",
-        "Baan 5"
-      ],
-      "supported": true
-    },
-    "peakz_vijfkamp_2026-12-29_08:00_90": {
-      "openCourts": 2,
-      "maxCourts": 7,
-      "totalPrice": 42.0,
-      "perPlayerPrice": 10.5,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 1 | 🎥",
-        "Baan 2"
-      ],
-      "supported": true
-    },
-    "peakz_vijfkamp_2026-12-29_08:30_60": {
-      "openCourts": 2,
-      "maxCourts": 7,
-      "totalPrice": 28.0,
-      "perPlayerPrice": 7.0,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 1 | 🎥",
-        "Baan 2"
-      ],
-      "supported": true
-    },
     "peakz_vijfkamp_2026-12-29_17:30_60": {
       "openCourts": 1,
       "maxCourts": 7,
@@ -16579,38 +15864,15 @@
       "supported": true
     },
     "peakz_vijfkamp_2026-12-29_22:30_60": {
-      "openCourts": 4,
+      "openCourts": 3,
       "maxCourts": 7,
       "totalPrice": 35.0,
       "perPlayerPrice": 8.75,
       "isPeak": false,
       "availableCourtNames": [
-        "Baan 1 | 🎥",
         "Baan 2",
         "Baan 5",
         "Baan 6"
-      ],
-      "supported": true
-    },
-    "peakz_vijfkamp_2026-12-29_10:30_60": {
-      "openCourts": 1,
-      "maxCourts": 7,
-      "totalPrice": 32.67,
-      "perPlayerPrice": 8.17,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 4 Mollie"
-      ],
-      "supported": true
-    },
-    "peakz_vijfkamp_2026-12-29_10:30_90": {
-      "openCourts": 1,
-      "maxCourts": 7,
-      "totalPrice": 49.0,
-      "perPlayerPrice": 12.25,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 4 Mollie"
       ],
       "supported": true
     },
@@ -16677,13 +15939,12 @@
       "supported": true
     },
     "peakz_vijfkamp_2026-12-30_13:00_60": {
-      "openCourts": 2,
+      "openCourts": 1,
       "maxCourts": 7,
       "totalPrice": 28.0,
       "perPlayerPrice": 7.0,
       "isPeak": false,
       "availableCourtNames": [
-        "Baan 2",
         "Baan 4 Mollie"
       ],
       "supported": true
@@ -17702,14 +16963,13 @@
       "supported": true
     },
     "peakz_vijfkamp_2027-01-03_14:00_60": {
-      "openCourts": 3,
+      "openCourts": 2,
       "maxCourts": 7,
       "totalPrice": 39.0,
       "perPlayerPrice": 9.75,
       "isPeak": false,
       "availableCourtNames": [
         "Baan 1 | 🎥",
-        "Baan 3 | 🎥",
         "Baan 4 Mollie"
       ],
       "supported": true
@@ -17772,58 +17032,6 @@
       ],
       "supported": true
     },
-    "peakz_vijfkamp_2027-01-03_12:00_60": {
-      "openCourts": 4,
-      "maxCourts": 7,
-      "totalPrice": 39.0,
-      "perPlayerPrice": 9.75,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 2",
-        "Baan 4 Mollie",
-        "Baan 6",
-        "Baan 7"
-      ],
-      "supported": true
-    },
-    "peakz_vijfkamp_2027-01-03_12:00_90": {
-      "openCourts": 2,
-      "maxCourts": 7,
-      "totalPrice": 58.5,
-      "perPlayerPrice": 14.62,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 2",
-        "Baan 4 Mollie"
-      ],
-      "supported": true
-    },
-    "peakz_vijfkamp_2027-01-03_13:00_60": {
-      "openCourts": 3,
-      "maxCourts": 7,
-      "totalPrice": 39.0,
-      "perPlayerPrice": 9.75,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 2",
-        "Baan 3 | 🎥",
-        "Baan 4 Mollie"
-      ],
-      "supported": true
-    },
-    "peakz_vijfkamp_2027-01-03_13:00_90": {
-      "openCourts": 3,
-      "maxCourts": 7,
-      "totalPrice": 58.5,
-      "perPlayerPrice": 14.62,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 2",
-        "Baan 3 | 🎥",
-        "Baan 4 Mollie"
-      ],
-      "supported": true
-    },
     "peakz_vijfkamp_2027-01-03_13:30_60": {
       "openCourts": 2,
       "maxCourts": 7,
@@ -17866,43 +17074,7 @@
       ],
       "supported": true
     },
-    "peakz_vijfkamp_2027-01-03_13:00_120": {
-      "openCourts": 2,
-      "maxCourts": 7,
-      "totalPrice": 78.0,
-      "perPlayerPrice": 19.5,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 3 | 🎥",
-        "Baan 4 Mollie"
-      ],
-      "supported": true
-    },
-    "peakz_vijfkamp_2027-01-03_14:00_90": {
-      "openCourts": 2,
-      "maxCourts": 7,
-      "totalPrice": 58.5,
-      "perPlayerPrice": 14.62,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 3 | 🎥",
-        "Baan 4 Mollie"
-      ],
-      "supported": true
-    },
-    "peakz_vijfkamp_2027-01-03_14:00_120": {
-      "openCourts": 2,
-      "maxCourts": 7,
-      "totalPrice": 78.0,
-      "perPlayerPrice": 19.5,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 3 | 🎥",
-        "Baan 4 Mollie"
-      ],
-      "supported": true
-    },
-    "peakz_vijfkamp_2027-01-03_14:30_60": {
+    "peakz_vijfkamp_2027-01-03_13:00_60": {
       "openCourts": 2,
       "maxCourts": 7,
       "totalPrice": 39.0,
@@ -17914,7 +17086,7 @@
       ],
       "supported": true
     },
-    "peakz_vijfkamp_2027-01-03_14:30_90": {
+    "peakz_vijfkamp_2027-01-03_13:00_90": {
       "openCourts": 2,
       "maxCourts": 7,
       "totalPrice": 58.5,
@@ -17926,14 +17098,26 @@
       ],
       "supported": true
     },
-    "peakz_vijfkamp_2027-01-03_15:00_60": {
-      "openCourts": 2,
+    "peakz_vijfkamp_2027-01-03_12:00_60": {
+      "openCourts": 3,
       "maxCourts": 7,
       "totalPrice": 39.0,
       "perPlayerPrice": 9.75,
       "isPeak": false,
       "availableCourtNames": [
-        "Baan 3 | 🎥",
+        "Baan 4 Mollie",
+        "Baan 6",
+        "Baan 7"
+      ],
+      "supported": true
+    },
+    "peakz_vijfkamp_2027-01-03_12:00_90": {
+      "openCourts": 1,
+      "maxCourts": 7,
+      "totalPrice": 58.5,
+      "perPlayerPrice": 14.62,
+      "isPeak": false,
+      "availableCourtNames": [
         "Baan 4 Mollie"
       ],
       "supported": true
@@ -17949,11 +17133,77 @@
       ],
       "supported": true
     },
+    "peakz_vijfkamp_2027-01-03_13:00_120": {
+      "openCourts": 1,
+      "maxCourts": 7,
+      "totalPrice": 78.0,
+      "perPlayerPrice": 19.5,
+      "isPeak": false,
+      "availableCourtNames": [
+        "Baan 4 Mollie"
+      ],
+      "supported": true
+    },
     "peakz_vijfkamp_2027-01-03_13:30_90": {
       "openCourts": 1,
       "maxCourts": 7,
       "totalPrice": 58.5,
       "perPlayerPrice": 14.62,
+      "isPeak": false,
+      "availableCourtNames": [
+        "Baan 4 Mollie"
+      ],
+      "supported": true
+    },
+    "peakz_vijfkamp_2027-01-03_14:00_90": {
+      "openCourts": 1,
+      "maxCourts": 7,
+      "totalPrice": 58.5,
+      "perPlayerPrice": 14.62,
+      "isPeak": false,
+      "availableCourtNames": [
+        "Baan 4 Mollie"
+      ],
+      "supported": true
+    },
+    "peakz_vijfkamp_2027-01-03_14:00_120": {
+      "openCourts": 1,
+      "maxCourts": 7,
+      "totalPrice": 78.0,
+      "perPlayerPrice": 19.5,
+      "isPeak": false,
+      "availableCourtNames": [
+        "Baan 4 Mollie"
+      ],
+      "supported": true
+    },
+    "peakz_vijfkamp_2027-01-03_14:30_60": {
+      "openCourts": 1,
+      "maxCourts": 7,
+      "totalPrice": 39.0,
+      "perPlayerPrice": 9.75,
+      "isPeak": false,
+      "availableCourtNames": [
+        "Baan 4 Mollie"
+      ],
+      "supported": true
+    },
+    "peakz_vijfkamp_2027-01-03_14:30_90": {
+      "openCourts": 1,
+      "maxCourts": 7,
+      "totalPrice": 58.5,
+      "perPlayerPrice": 14.62,
+      "isPeak": false,
+      "availableCourtNames": [
+        "Baan 4 Mollie"
+      ],
+      "supported": true
+    },
+    "peakz_vijfkamp_2027-01-03_15:00_60": {
+      "openCourts": 1,
+      "maxCourts": 7,
+      "totalPrice": 39.0,
+      "perPlayerPrice": 9.75,
       "isPeak": false,
       "availableCourtNames": [
         "Baan 4 Mollie"
@@ -18042,38 +17292,35 @@
       "supported": true
     },
     "peakz_vijfkamp_2027-01-03_11:00_60": {
-      "openCourts": 2,
+      "openCourts": 1,
       "maxCourts": 7,
       "totalPrice": 39.0,
       "perPlayerPrice": 9.75,
       "isPeak": false,
       "availableCourtNames": [
-        "Baan 6",
-        "Baan 7"
+        "Baan 6"
       ],
       "supported": true
     },
     "peakz_vijfkamp_2027-01-03_11:00_90": {
-      "openCourts": 2,
+      "openCourts": 1,
       "maxCourts": 7,
       "totalPrice": 58.5,
       "perPlayerPrice": 14.62,
       "isPeak": false,
       "availableCourtNames": [
-        "Baan 6",
-        "Baan 7"
+        "Baan 6"
       ],
       "supported": true
     },
     "peakz_vijfkamp_2027-01-03_11:00_120": {
-      "openCourts": 2,
+      "openCourts": 1,
       "maxCourts": 7,
       "totalPrice": 78.0,
       "perPlayerPrice": 19.5,
       "isPeak": false,
       "availableCourtNames": [
-        "Baan 6",
-        "Baan 7"
+        "Baan 6"
       ],
       "supported": true
     },
@@ -24847,7 +24094,7 @@
       "supported": true
     },
     "peakz_vijfkamp_2027-01-16_18:00_120": {
-      "openCourts": 6,
+      "openCourts": 4,
       "maxCourts": 7,
       "totalPrice": 72.0,
       "perPlayerPrice": 18.0,
@@ -24856,9 +24103,7 @@
         "Baan 1 | 🎥",
         "Baan 2",
         "Baan 3 | 🎥",
-        "Baan 4 Mollie",
-        "Baan 5",
-        "Baan 7"
+        "Baan 4 Mollie"
       ],
       "supported": true
     },
@@ -24880,7 +24125,7 @@
       "supported": true
     },
     "peakz_vijfkamp_2027-01-16_18:30_90": {
-      "openCourts": 6,
+      "openCourts": 4,
       "maxCourts": 7,
       "totalPrice": 54.0,
       "perPlayerPrice": 13.5,
@@ -24889,14 +24134,12 @@
         "Baan 1 | 🎥",
         "Baan 2",
         "Baan 3 | 🎥",
-        "Baan 4 Mollie",
-        "Baan 5",
-        "Baan 7"
+        "Baan 4 Mollie"
       ],
       "supported": true
     },
     "peakz_vijfkamp_2027-01-16_18:30_120": {
-      "openCourts": 6,
+      "openCourts": 4,
       "maxCourts": 7,
       "totalPrice": 72.0,
       "perPlayerPrice": 18.0,
@@ -24905,14 +24148,12 @@
         "Baan 1 | 🎥",
         "Baan 2",
         "Baan 3 | 🎥",
-        "Baan 4 Mollie",
-        "Baan 5",
-        "Baan 7"
+        "Baan 4 Mollie"
       ],
       "supported": true
     },
     "peakz_vijfkamp_2027-01-16_19:00_60": {
-      "openCourts": 6,
+      "openCourts": 4,
       "maxCourts": 7,
       "totalPrice": 36.0,
       "perPlayerPrice": 9.0,
@@ -24921,14 +24162,12 @@
         "Baan 1 | 🎥",
         "Baan 2",
         "Baan 3 | 🎥",
-        "Baan 4 Mollie",
-        "Baan 5",
-        "Baan 7"
+        "Baan 4 Mollie"
       ],
       "supported": true
     },
     "peakz_vijfkamp_2027-01-16_19:00_90": {
-      "openCourts": 6,
+      "openCourts": 4,
       "maxCourts": 7,
       "totalPrice": 54.0,
       "perPlayerPrice": 13.5,
@@ -24937,14 +24176,12 @@
         "Baan 1 | 🎥",
         "Baan 2",
         "Baan 3 | 🎥",
-        "Baan 4 Mollie",
-        "Baan 5",
-        "Baan 7"
+        "Baan 4 Mollie"
       ],
       "supported": true
     },
     "peakz_vijfkamp_2027-01-16_19:00_120": {
-      "openCourts": 6,
+      "openCourts": 4,
       "maxCourts": 7,
       "totalPrice": 72.0,
       "perPlayerPrice": 18.0,
@@ -24953,14 +24190,12 @@
         "Baan 1 | 🎥",
         "Baan 2",
         "Baan 3 | 🎥",
-        "Baan 4 Mollie",
-        "Baan 5",
-        "Baan 7"
+        "Baan 4 Mollie"
       ],
       "supported": true
     },
     "peakz_vijfkamp_2027-01-16_19:30_60": {
-      "openCourts": 6,
+      "openCourts": 4,
       "maxCourts": 7,
       "totalPrice": 36.0,
       "perPlayerPrice": 9.0,
@@ -24969,14 +24204,12 @@
         "Baan 1 | 🎥",
         "Baan 2",
         "Baan 3 | 🎥",
-        "Baan 4 Mollie",
-        "Baan 5",
-        "Baan 7"
+        "Baan 4 Mollie"
       ],
       "supported": true
     },
     "peakz_vijfkamp_2027-01-16_19:30_90": {
-      "openCourts": 6,
+      "openCourts": 4,
       "maxCourts": 7,
       "totalPrice": 54.0,
       "perPlayerPrice": 13.5,
@@ -24985,14 +24218,12 @@
         "Baan 1 | 🎥",
         "Baan 2",
         "Baan 3 | 🎥",
-        "Baan 4 Mollie",
-        "Baan 5",
-        "Baan 7"
+        "Baan 4 Mollie"
       ],
       "supported": true
     },
     "peakz_vijfkamp_2027-01-16_19:30_120": {
-      "openCourts": 6,
+      "openCourts": 4,
       "maxCourts": 7,
       "totalPrice": 72.0,
       "perPlayerPrice": 18.0,
@@ -25001,14 +24232,12 @@
         "Baan 1 | 🎥",
         "Baan 2",
         "Baan 3 | 🎥",
-        "Baan 4 Mollie",
-        "Baan 5",
-        "Baan 7"
+        "Baan 4 Mollie"
       ],
       "supported": true
     },
     "peakz_vijfkamp_2027-01-16_20:00_60": {
-      "openCourts": 6,
+      "openCourts": 4,
       "maxCourts": 7,
       "totalPrice": 36.0,
       "perPlayerPrice": 9.0,
@@ -25017,14 +24246,12 @@
         "Baan 1 | 🎥",
         "Baan 2",
         "Baan 3 | 🎥",
-        "Baan 4 Mollie",
-        "Baan 5",
-        "Baan 7"
+        "Baan 4 Mollie"
       ],
       "supported": true
     },
     "peakz_vijfkamp_2027-01-16_20:00_90": {
-      "openCourts": 6,
+      "openCourts": 4,
       "maxCourts": 7,
       "totalPrice": 54.0,
       "perPlayerPrice": 13.5,
@@ -25033,14 +24260,12 @@
         "Baan 1 | 🎥",
         "Baan 2",
         "Baan 3 | 🎥",
-        "Baan 4 Mollie",
-        "Baan 5",
-        "Baan 7"
+        "Baan 4 Mollie"
       ],
       "supported": true
     },
     "peakz_vijfkamp_2027-01-16_20:30_60": {
-      "openCourts": 6,
+      "openCourts": 4,
       "maxCourts": 7,
       "totalPrice": 36.0,
       "perPlayerPrice": 9.0,
@@ -25049,14 +24274,12 @@
         "Baan 1 | 🎥",
         "Baan 2",
         "Baan 3 | 🎥",
-        "Baan 4 Mollie",
-        "Baan 5",
-        "Baan 7"
+        "Baan 4 Mollie"
       ],
       "supported": true
     },
     "peakz_vijfkamp_2027-01-16_20:30_90": {
-      "openCourts": 6,
+      "openCourts": 4,
       "maxCourts": 7,
       "totalPrice": 54.0,
       "perPlayerPrice": 13.5,
@@ -25065,14 +24288,12 @@
         "Baan 1 | 🎥",
         "Baan 2",
         "Baan 3 | 🎥",
-        "Baan 4 Mollie",
-        "Baan 5",
-        "Baan 7"
+        "Baan 4 Mollie"
       ],
       "supported": true
     },
     "peakz_vijfkamp_2027-01-16_20:30_120": {
-      "openCourts": 6,
+      "openCourts": 4,
       "maxCourts": 7,
       "totalPrice": 72.0,
       "perPlayerPrice": 18.0,
@@ -25081,9 +24302,7 @@
         "Baan 1 | 🎥",
         "Baan 2",
         "Baan 3 | 🎥",
-        "Baan 4 Mollie",
-        "Baan 5",
-        "Baan 7"
+        "Baan 4 Mollie"
       ],
       "supported": true
     },
@@ -25122,7 +24341,7 @@
       "supported": true
     },
     "peakz_vijfkamp_2027-01-16_21:30_60": {
-      "openCourts": 6,
+      "openCourts": 4,
       "maxCourts": 7,
       "totalPrice": 36.0,
       "perPlayerPrice": 9.0,
@@ -25131,9 +24350,7 @@
         "Baan 1 | 🎥",
         "Baan 2",
         "Baan 3 | 🎥",
-        "Baan 4 Mollie",
-        "Baan 5",
-        "Baan 7"
+        "Baan 4 Mollie"
       ],
       "supported": true
     },

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T00:54:02.934962+00:00",
+  "updatedAt": "2026-12-30T07:30:22.217418+00:00",
   "source": "GitHub Actions Live Sync",
   "clubStatus": {
     "padellers_vhv": "portal_only",
@@ -8,18 +8,6 @@
     "david_lloyd_vhv": "portal_only"
   },
   "slots": {
-    "peakz_beurs_2026-12-30_08:30_60": {
-      "openCourts": 2,
-      "maxCourts": 8,
-      "totalPrice": 28.0,
-      "perPlayerPrice": 7.0,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 1 | 🎥",
-        "Baan 8"
-      ],
-      "supported": true
-    },
     "peakz_beurs_2026-12-30_10:30_60": {
       "openCourts": 1,
       "maxCourts": 8,
@@ -224,28 +212,6 @@
       "isPeak": true,
       "availableCourtNames": [
         "Baan 7"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-30_08:30_90": {
-      "openCourts": 1,
-      "maxCourts": 8,
-      "totalPrice": 44.62,
-      "perPlayerPrice": 11.15,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 8"
-      ],
-      "supported": true
-    },
-    "peakz_beurs_2026-12-30_08:30_120": {
-      "openCourts": 1,
-      "maxCourts": 8,
-      "totalPrice": 59.5,
-      "perPlayerPrice": 14.88,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 8"
       ],
       "supported": true
     },
@@ -15926,22 +15892,6 @@
       "availableCourtNames": [
         "Baan 7",
         "Baan 8"
-      ],
-      "supported": true
-    },
-    "peakz_vijfkamp_2026-12-30_08:00_60": {
-      "openCourts": 6,
-      "maxCourts": 7,
-      "totalPrice": 28.0,
-      "perPlayerPrice": 7.0,
-      "isPeak": false,
-      "availableCourtNames": [
-        "Baan 1 | 🎥",
-        "Baan 3 | 🎥",
-        "Baan 4 Mollie",
-        "Baan 5",
-        "Baan 6",
-        "Baan 7"
       ],
       "supported": true
     },
